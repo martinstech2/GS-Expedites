@@ -1,0 +1,2 @@
+import Link from 'next/link';import {Eyebrow} from '@/components/ui/shared';
+export default function NotFound(){return <section className="section not-found"><div className="shell"><Eyebrow>404 · ROUTE NOT FOUND</Eyebrow><h1>This route has changed.</h1><p>Explore our freight resources or return to the homepage.</p><Link className="btn btn-primary" href="/">Back to homepage ↗</Link></div></section>}
