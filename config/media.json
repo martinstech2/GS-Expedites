@@ -1,0 +1,258 @@
+{
+  "pages": {
+    "hero": {
+      "id": 8994766,
+      "alt": "White tractor-trailer travelling through the mountains near Jaffray, British Columbia"
+    },
+    "about": {
+      "id": 4487383,
+      "alt": "Two warehouse workers coordinating a shipment among stocked shelves"
+    },
+    "cta": {
+      "id": 5959507,
+      "alt": "Freight truck navigating a winding mountain road"
+    },
+    "aboutHero": {
+      "id": 34106714,
+      "alt": "Red semi-truck parked in an industrial area of Montréal"
+    },
+    "servicesHero": {
+      "id": 35501715,
+      "alt": "Aerial view of trucks at an industrial loading dock"
+    },
+    "industriesHero": {
+      "id": 39839903,
+      "alt": "Industrial factory worker operating production equipment"
+    },
+    "coverage": {
+      "id": 31780878,
+      "alt": "Delivery truck driving along a scenic mountain highway"
+    },
+    "resourcesHero": {
+      "id": 38195854,
+      "alt": "Organized warehouse shelves stocked with packaged cargo"
+    }
+  },
+  "services": {
+    "full-truckload": {
+      "home": {
+        "id": 40650628,
+        "alt": "Semi-truck travelling on a highway at dusk"
+      },
+      "card": {
+        "id": 40728484,
+        "alt": "White semi-truck driving along a highway surrounded by fall foliage"
+      },
+      "detail": {
+        "id": 37753989,
+        "alt": "Blue semi-truck travelling on a scenic highway with mountains"
+      }
+    },
+    "less-than-truckload": {
+      "home": {
+        "id": 34585120,
+        "alt": "Forklift operators loading pallets onto a truck"
+      },
+      "card": {
+        "id": 27793715,
+        "alt": "Forklift operator transporting packaged material in a warehouse"
+      },
+      "detail": {
+        "id": 29786116,
+        "alt": "White delivery truck exiting a warehouse loading dock"
+      }
+    },
+    "expedited-freight": {
+      "home": {
+        "id": 27099095,
+        "alt": "Red semi-trailer travelling on an open highway"
+      },
+      "card": {
+        "id": 27508769,
+        "alt": "Blue freight truck travelling past the Monument Valley landscape"
+      },
+      "detail": {
+        "id": 6563903,
+        "alt": "Red semi-truck travelling through a Nevada highway landscape"
+      }
+    },
+    "cross-border": {
+      "home": {
+        "id": 37538283,
+        "alt": "Semi-truck crossing a bridge in Washington State"
+      },
+      "card": {
+        "id": 9754798,
+        "alt": "Red truck transporting a blue shipping container along a tree-lined road"
+      },
+      "detail": {
+        "id": 28438301,
+        "alt": "Cargo terminal workers and stacked shipping containers"
+      }
+    },
+    "dry-van": {
+      "home": {
+        "id": 12261472,
+        "alt": "White semi-truck travelling on a highway under a cloudy sky"
+      },
+      "card": {
+        "id": 5876475,
+        "alt": "Enclosed red trailer at a warehouse loading dock"
+      },
+      "detail": {
+        "id": 2449454,
+        "alt": "Semi-trailer parked at an industrial loading dock"
+      }
+    },
+    "temperature-controlled": {
+      "home": {
+        "id": 27099094,
+        "alt": "Refrigerated trucks parked in an industrial lot"
+      },
+      "card": {
+        "id": 11678431,
+        "alt": "Forklift handling boxed organic produce for shipment"
+      },
+      "detail": {
+        "id": 12519455,
+        "alt": "Crate of fresh vegetables inside a delivery truck"
+      }
+    },
+    "flatbed": {
+      "home": null,
+      "card": {
+        "id": 38095094,
+        "alt": "Yellow construction equipment loaded onto a flatbed trailer"
+      },
+      "detail": {
+        "id": 36556568,
+        "alt": "Truck carrying a large steel beam on a snowy highway"
+      }
+    },
+    "dedicated-transportation": {
+      "home": null,
+      "card": {
+        "id": 16663684,
+        "alt": "Semi-trucks parked in a commercial truck yard in Nova Scotia"
+      },
+      "detail": {
+        "id": 14437601,
+        "alt": "Orange semi-truck travelling along a tree-lined road"
+      }
+    }
+  },
+  "industries": {
+    "manufacturing": {
+      "home": {
+        "id": 32407077,
+        "alt": "Factory worker operating industrial machinery"
+      },
+      "detail": {
+        "id": 11765539,
+        "alt": "Workers operating machinery in an industrial factory"
+      }
+    },
+    "retail-ecommerce": {
+      "home": {
+        "id": 5156696,
+        "alt": "Warehouse aisles lined with stacked merchandise and packaging"
+      },
+      "detail": {
+        "id": 11835350,
+        "alt": "High warehouse shelves stocked with merchandise and cartons"
+      }
+    },
+    "automotive": {
+      "home": {
+        "id": 33559401,
+        "alt": "Close-up of automotive engine assembly"
+      },
+      "detail": {
+        "id": 16135855,
+        "alt": "Automotive engines stored in an industrial workshop"
+      }
+    },
+    "food-beverage": {
+      "home": {
+        "id": 1267338,
+        "alt": "Warehouse worker moving beverage crates with a forklift"
+      },
+      "detail": {
+        "id": 36853837,
+        "alt": "Blue crates filled with fresh oranges ready for distribution"
+      }
+    },
+    "construction": {
+      "home": {
+        "id": 12278572,
+        "alt": "Stacks of lumber stored in an industrial warehouse"
+      },
+      "detail": {
+        "id": 10261153,
+        "alt": "Building materials neatly stacked in a warehouse"
+      }
+    },
+    "industrial-commercial": {
+      "home": {
+        "id": 36003983,
+        "alt": "Industrial yard with stacked metal beams and pallets"
+      },
+      "detail": {
+        "id": 34221998,
+        "alt": "Spacious industrial warehouse containing packaged commercial freight"
+      }
+    }
+  },
+  "articles": {
+    "canadian-freight-brokerage-guide": {
+      "card": {
+        "id": 6169164,
+        "alt": "Delivery worker recording shipment details on a clipboard"
+      },
+      "detail": {
+        "id": 1543924,
+        "alt": "Warehouse worker checking shipment documents"
+      }
+    },
+    "ftl-vs-ltl-canada": {
+      "card": {
+        "id": 34585139,
+        "alt": "Pallet jack inside an empty truck trailer"
+      },
+      "detail": {
+        "id": 15016531,
+        "alt": "Forklift operator loading wooden pallets in a warehouse"
+      }
+    },
+    "expedited-shipping-planning": {
+      "card": {
+        "id": 15595843,
+        "alt": "Cargo truck travelling on an expressway on a clear day"
+      },
+      "detail": {
+        "id": 5410923,
+        "alt": "Cargo truck on an open highway at sunset"
+      }
+    },
+    "cross-border-freight-checklist": {
+      "card": {
+        "id": 27732803,
+        "alt": "Stacked cargo containers at a shipping terminal"
+      },
+      "detail": {
+        "id": 9211514,
+        "alt": "Aerial view of intermodal shipping containers at a port"
+      }
+    },
+    "freight-quote-checklist": {
+      "card": {
+        "id": 6170102,
+        "alt": "Shipping checklist on a clipboard held over a box"
+      },
+      "detail": {
+        "id": 4481260,
+        "alt": "Warehouse workers preparing packages and pallets for shipment"
+      }
+    }
+  }
+}
