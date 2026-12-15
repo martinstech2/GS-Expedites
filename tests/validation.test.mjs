@@ -1,0 +1,12 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {validateInquiry} from '../lib/validation.mjs';
+const valid={kind:'quote',name:'Test User',company:'Test Company',email:'test@example.com',originCity:'Montréal',originRegion:'QC',destinationCity:'Toronto',destinationRegion:'ON',freightType:'Full Truckload (FTL)',consent:true};
+test('valid freight inquiry',()=>assert.equal(validateInquiry(valid).data.email,'test@example.com'));
+test('rejects absent required field',()=>assert.ok(validateInquiry({...valid,originCity:''}).error));
+test('rejects malformed email',()=>assert.ok(validateInquiry({...valid,email:'invalid'}).error));
+test('requires consent',()=>assert.ok(validateInquiry({...valid,consent:false}).error));
+test('rejects honeypot',()=>assert.ok(validateInquiry({...valid,website:'spam'}).error));
+test('rejects excessive detail',()=>assert.ok(validateInquiry({...valid,details:'x'.repeat(2501)}).error));
+test('rejects invalid date',()=>assert.ok(validateInquiry({...valid,pickupDate:'2026-02-31'}).error));
+test('rejects invalid pallet count',()=>assert.ok(validateInquiry({...valid,pallets:'-1'}).error));
+test('valid contact inquiry',()=>assert.ok(validateInquiry({kind:'contact',name:'Test',company:'Example',email:'test@example.com',subject:'General',details:'Inquiry',consent:true}).data));
+test('rejects invalid contact inquiry',()=>assert.ok(validateInquiry({kind:'contact',name:'Test',company:'Example',email:'test@example.com',consent:true}).error));

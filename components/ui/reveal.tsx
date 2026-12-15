@@ -1,0 +1,3 @@
+'use client';
+import {useEffect} from 'react';
+export function RevealController(){useEffect(()=>{if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;const io=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('entered');io.unobserve(e.target)}})},{threshold:0.08});const observe=()=>document.querySelectorAll('[data-reveal]:not(.entered)').forEach(el=>io.observe(el));observe();const mo=new MutationObserver(observe);mo.observe(document.body,{childList:true,subtree:true});return()=>{io.disconnect();mo.disconnect()}},[]);return null}

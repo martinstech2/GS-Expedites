@@ -1,0 +1,2 @@
+import Link from 'next/link';
+export function Brand({light=false}:{light?:boolean}){return <Link href="/" className={'brand '+(light?'brand-light':'')} aria-label="GS Expedites home"><svg viewBox="0 0 58 46" width="58" height="46" aria-hidden="true"><path fill="currentColor" d="M3 7h30l-8 9H13l-7 15h21l4-8H18l5-6h19L30 39H0z"/><path fill="#e8a23a" d="M34 7h24L47 18H35l-7 9h16L33 39H21l7-9 7-9 7-8H29z"/></svg><span><strong>GS<span> EXPEDITES</span></strong><small>FREIGHT BROKERAGE</small></span></Link>}

@@ -1,0 +1,1 @@
+import type {MetadataRoute} from 'next';import {siteUrl,indexable} from '@/config/company';export default function robots():MetadataRoute.Robots{return {rules:{userAgent:'*',allow:indexable?'/':undefined,disallow:indexable?'/api/':'/'},sitemap:indexable?siteUrl+'/sitemap.xml':undefined};}
