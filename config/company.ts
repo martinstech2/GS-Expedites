@@ -2,9 +2,13 @@ export const company = {
  name:'GS Expedites',
  positioning:'Canadian freight brokerage',
  market:'Canada',
- address:{line1:'1200 Boulevard René-Lévesque O, Suite 1800',line2:'Montréal, QC H3B 4W8',country:'Canada',status:'Temporary virtual business address — not a staffed office or confirmed operating location.'},
-  phone: '+1 234 567 8901' as string | null,
-  email: 'info@gsexpedites.com' as string | null,
+ location:'Calgary, Alberta',
+ city:'Calgary',
+ address:{line1:'3016 5 Ave NE',line2:'Calgary, AB',country:'Canada',region:'AB'},
+ phone:'888-242-7932',
+ phoneHref:'tel:+18882427932',
+ email:'info@gsexpedite.com',
+ logo:'/images/gs-expedite-logo.webp',
  serviceStatus:'Freight categories are available for inquiry only. Carrier capacity, route, equipment and regulatory requirements must be confirmed before booking.',
 };
 const configured = process.env.NEXT_PUBLIC_SITE_URL || (process.env.VERCEL_PROJECT_PRODUCTION_URL ? 'https://'+process.env.VERCEL_PROJECT_PRODUCTION_URL : '');
